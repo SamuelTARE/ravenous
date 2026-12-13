@@ -1,0 +1,44 @@
+.business {
+  width: 100%;
+  max-width: 360px;
+  color: #6f6f6f;
+}
+
+.image {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+}
+
+.name {
+  margin: 1rem 0;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid #6f6f6f;
+  color: #000;
+  font-weight: 400;
+}
+
+.info {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  line-height: 1.4;
+}
+
+.info p {
+  margin: 0 0 0.25rem;
+}
+
+.reviews {
+  text-align: right;
+}
+
+.category {
+  color: #cc3c1f;
+  text-transform: uppercase;
+}
+
+.rating {
+  color: #cc3c1f;
+  font-size: 1.2rem;
+}
