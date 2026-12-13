@@ -1,4 +1,4 @@
-# Ravenous
+# Ravenous (From CodeCademy)
 
 Ravenous is a restaurant recommendation website that will let users search for local businesses by keyword and location. It is a Codecademy project, built in four parts, that replicates the core functionality of Yelp.
 
