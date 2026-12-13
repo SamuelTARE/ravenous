@@ -1,10 +1,10 @@
 import './App.css';
-import Business from './components/Business/Business';
+import BusinessList from './components/BusinessList/BusinessList';
 
 function App() {
   return (
     <div className="App">
-      <Business />
+      <BusinessList />
     </div>
   );
 }

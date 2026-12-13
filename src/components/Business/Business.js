@@ -1,18 +1,6 @@
 import styles from './Business.module.css';
 
-const business = {
-  imageSrc: `${process.env.PUBLIC_URL}/logo512.png`,
-  name: 'MarginOtto Pizzeria',
-  address: '1010 Paddington Way',
-  city: 'Flavortown',
-  state: 'NY',
-  zipCode: '10101',
-  category: 'Italian',
-  rating: 4.5,
-  reviewCount: 90,
-};
-
-function Business() {
+function Business({ business }) {
   return (
     <div className={styles.business}>
       <img className={styles.image} src={business.imageSrc} alt={business.name} />
