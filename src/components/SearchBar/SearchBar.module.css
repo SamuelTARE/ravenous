@@ -1,0 +1,70 @@
+.searchBar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 2rem 1rem;
+  background-color: #a72b0c;
+}
+
+.sortOptions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.sortButton,
+.active {
+  padding: 0.25rem 0.75rem;
+  border: none;
+  border-bottom: 2px solid transparent;
+  background: none;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+
+.sortButton:hover {
+  border-bottom-color: #f2b3a5;
+}
+
+.active {
+  composes: sortButton;
+  border-bottom-color: #fff;
+  font-weight: 700;
+}
+
+.fields {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  width: 100%;
+}
+
+.fields input {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 320px;
+  padding: 0.75rem;
+  border: none;
+  border-radius: 4px;
+  font: inherit;
+}
+
+.submit {
+  padding: 0.75rem 3rem;
+  border: none;
+  border-radius: 4px;
+  background-color: #fff;
+  color: #a72b0c;
+  font: inherit;
+  font-weight: 700;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.submit:hover {
+  background-color: #fbe3de;
+}
