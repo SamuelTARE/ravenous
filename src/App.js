@@ -10,6 +10,9 @@ function searchYelp({ term, location, sort_by }) {
 function App() {
   return (
     <div className="App">
+      <header className="App-header">
+        <h1>Ravenous</h1>
+      </header>
       <SearchBar onSearch={searchYelp} />
       <BusinessList />
     </div>
